@@ -7,6 +7,7 @@ class AppTest {
     public static void main(final String[] args) throws Exception {
         final var code = Files.readString(Path.of("App.java"));
 
-        assertThat(code).containsPattern("//\\s*TODO");
+        // A single-line TODO comment with a note after it
+        assertThat(code).containsPattern("//[ \\t]*TODO\\b(?::|[ \\t])[ \\t]*\\S");
     }
 }
