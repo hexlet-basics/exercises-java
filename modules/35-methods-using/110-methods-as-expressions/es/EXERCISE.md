@@ -6,4 +6,4 @@ First: N
 Last: t
 ```
 
-Intenta crear una sola variable en la que se escriba directamente el texto necesario antes de imprimirlo en pantalla. En esta lección practicamos la habilidad de construir una expresión compuesta.
+Reúne todo el texto necesario en una sola variable nueva y muéstrala en pantalla. No hace falta crear otras variables además de ella y `text`. En esta lección practicamos la habilidad de construir una expresión compuesta.

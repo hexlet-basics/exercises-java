@@ -6,4 +6,4 @@ First: N
 Last: t
 ```
 
-Try to create only one variable, into which the needed text is written right before printing to the screen. In this lesson, we practice the skill of assembling a compound expression.
+Put all the required text into one new variable and print it. You don't need any other variables besides it and `text`. In this lesson, we practice the skill of assembling a compound expression.
