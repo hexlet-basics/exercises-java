@@ -1,5 +1,5 @@
 
-Implement the method `joinNumbersFromRange()`, which joins all the numbers from a range into a string:
+Implement the method `joinNumbersFromRange()`, which joins all the numbers from a range into a string and returns it:
 
 ```java
 App.joinNumbersFromRange(1, 1); // "1"
