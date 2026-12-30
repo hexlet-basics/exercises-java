@@ -1,5 +1,5 @@
 
-Implementa el método `joinNumbersFromRange()`, que une todos los números del rango en una cadena:
+Implementa el método `joinNumbersFromRange()`, que une todos los números del rango en una cadena y la devuelve:
 
 ```java
 App.joinNumbersFromRange(1, 1); // "1"

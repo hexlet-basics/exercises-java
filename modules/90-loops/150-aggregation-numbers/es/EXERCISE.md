@@ -1,5 +1,5 @@
 
-Implementa el método `multiplyNumbersFromRange()`, que multiplica los números en el rango especificado, incluyendo los límites del rango. Ejemplo de llamada:
+Implementa el método `multiplyNumbersFromRange()`, que multiplica los números en el rango especificado, incluyendo los límites del rango, y devuelve el resultado. Ejemplo de llamada:
 
 ```java
 App.multiplyNumbersFromRange(1, 5); // 1 * 2 * 3 * 4 * 5 = 120
