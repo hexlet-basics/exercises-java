@@ -99,7 +99,7 @@ Pay attention to the following points:
     Dunsen
     ```
 
-   Why did two empty lines appear before the string _Dunsen_, and not one? The point is that `System.out.println()` automatically adds a line feed character to the end when it outputs a value.
+   Why did two empty lines appear before the line _Dunsen_, and not one? The point is that `System.out.println()` automatically adds a line feed character to the end when it outputs a value.
 
    Thus, we specified one line feed explicitly, passing this escape sequence character as an argument to the function, and the second line feed was added by the function itself automatically.
 

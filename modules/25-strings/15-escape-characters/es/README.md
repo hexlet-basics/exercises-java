@@ -97,7 +97,7 @@ Ten en cuenta los siguientes puntos:
     Dunsen
     ```
 
-   ¿Por qué aparecieron dos líneas vacías antes de la cadena _Dunsen_ en lugar de una? El caso es que `System.out.println()` agrega automáticamente un carácter de salto de línea al final al imprimir un valor.
+   ¿Por qué aparecieron dos líneas vacías antes de la línea _Dunsen_ en lugar de una? El caso es que `System.out.println()` agrega automáticamente un carácter de salto de línea al final al imprimir un valor.
 
    Por lo tanto, especificamos un salto de línea explícitamente pasando este carácter de secuencia de escape como argumento a la función, y el segundo salto de línea se agregó automáticamente por la función.
 
